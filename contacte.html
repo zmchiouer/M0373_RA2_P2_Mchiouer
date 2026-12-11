@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descobreix el Japó: cultura, llocs, gastronomia i paisatges.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Contacte | Japó</title>
+</head>
+<body>
+<a class="skip-link" href="#contingut">Ves al contingut</a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Japó, pàgina inicial"><span class="brand-mark">日</span><span>JAPÓ<span class="brand-sub">GUIA DE VIATGE</span></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menú <span aria-hidden="true">☰</span></button>
+  <nav class="main-nav" id="menu-principal" aria-label="Navegació principal"><ul><li><a href="index.html" class="" >Inici</a></li><li><a href="llocs.html" class="" >Llocs</a></li><li><a href="plats.html" class="" >Gastronomia</a></li><li><a href="galeria.html" class="" >Galeria</a></li><li><a href="contacte.html" class="actiu" aria-current="page">Contacte</a></li></ul></nav>
+</header>
+<main id="contingut">
+
+<section class="page-heading section-wrap"><p class="eyebrow accent">04 / CONTACTE</p><h1>Parlem del teu viatge</h1><p>Envia'ns les teves preguntes o explica'ns quins llocs t'agradaria descobrir.</p></section>
+<section class="contact-layout section-wrap">
+  <div class="contact-aside"><p class="eyebrow accent">ESTEM AQUÍ PER AJUDAR</p><h2>Comencem a preparar la ruta?</h2><p>Aquest formulari és una demostració acadèmica de validació HTML5. Les dades no s'envien a cap servidor.</p><div class="contact-mark">日本</div></div>
+  <form class="contact-form" action="#" method="get" id="contact-form">
+    <p class="form-intro">Els camps marcats amb * són obligatoris.</p>
+    <div class="form-row"><div class="form-field"><label for="nom">Nom i cognoms *</label><input id="nom" name="nom" type="text" placeholder="El teu nom" minlength="3" maxlength="60" required autocomplete="name"></div>
+    <div class="form-field"><label for="email">Correu electrònic *</label><input id="email" name="email" type="email" placeholder="nom@exemple.com" maxlength="100" required autocomplete="email"></div></div>
+    <div class="form-field"><label for="assumpte">Assumpte *</label><input id="assumpte" name="assumpte" type="text" placeholder="En què et podem ajudar?" minlength="3" maxlength="100" required></div>
+    <div class="form-field"><label for="interes">Què t'interessa més?</label><select id="interes" name="interes"><option value="">Selecciona una opció</option><option>Ciutats i cultura</option><option>Natura i paisatges</option><option>Gastronomia</option><option>Una mica de tot</option></select></div>
+    <div class="form-field"><label for="missatge">Missatge *</label><textarea id="missatge" name="missatge" rows="5" minlength="10" maxlength="1000" placeholder="Escriu aquí el teu missatge..." required></textarea></div>
+    <label class="check-field"><input type="checkbox" name="privacitat" required><span>He llegit i accepto les condicions del formulari de demostració. *</span></label>
+    <button class="button button-dark" type="submit">Validar formulari <span aria-hidden="true">→</span></button>
+    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+</main>
+<footer class="site-footer"><div><strong>JAPÓ</strong><span>Una guia per descobrir el país del sol naixent.</span></div><p>Projecte web · M0373 RA2 P2 · Zakaria Mchiouer</p></footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
